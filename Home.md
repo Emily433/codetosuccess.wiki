@@ -3,3 +3,5 @@ https://media.glampinghub.com/CACHE/images/accommodations/vintage-vw-campervan-r
 
 
 https://www.emilyhirsh.com/theme/etv-logo.png
+
+https://emilyparks18.files.wordpress.com/2013/09/emily.jpeg?w=788
