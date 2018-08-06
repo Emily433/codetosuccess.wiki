@@ -1,3 +1,27 @@
 
 check if this link will work and then show it off to everyone 
 file:///home/emilym/Documents/codetosuccess/Gradpro/Dreamcar.html#
+
+
+
+
+{
+  "name": "deploy",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "npm": "5.7.1",
+    "node": "9.5.0"
+  },
+  "dependencies": {
+    "react": "^16.2.0",
+    "react-dom": "^16.2.0",
+    "react-scripts": "1.1.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  }
+}
