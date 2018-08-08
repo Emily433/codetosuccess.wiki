@@ -11,4 +11,4 @@ http://www.thatericalper.com/wp-content/uploads/2018/05/Billboard-Logo.jpg
 
 
 https://www.billboard.com/charts/hot-1001. 
-1. https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Billboard_logo.svg/2000px-Billboard_logo.svg.png
+1. http://www.completemusicupdate.com/wp-content/uploads/2016/02/officialtrendingchart1250.jpg
