@@ -12,3 +12,4 @@ http://www.thatericalper.com/wp-content/uploads/2018/05/Billboard-Logo.jpg
 
 https://www.billboard.com/charts/hot-1001. 
 1. http://www.completemusicupdate.com/wp-content/uploads/2016/02/officialtrendingchart1250.jpg
+http://2.bp.blogspot.com/-oXq2bXfDJCU/UAcIpl_efCI/AAAAAAAAACE/93IrBn8ToiE/s1600/Billboard2.png
