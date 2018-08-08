@@ -10,4 +10,5 @@ https://developer.spotify.com/assets/branding-guidelines/logoMisuse5@2x.png
 http://www.thatericalper.com/wp-content/uploads/2018/05/Billboard-Logo.jpg
 
 
-https://www.billboard.com/charts/hot-100
+https://www.billboard.com/charts/hot-1001. 
+1. https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Billboard_logo.svg/2000px-Billboard_logo.svg.png
