@@ -1,1 +1,1 @@
-https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjP7KSn7t3cAhWJHHwKHaxgCbsQjRx6BAgBEAU&url=https%3A%2F%2Fdiymusician.cdbaby.com%2Fmusic-promotion%2F6-primary-types-spotify-playlists-can-feature-song%2F&psig=AOvVaw2RCzg_ba41ssUYokajAilq&ust=1533831642217815
+https://developer.spotify.com/assets/branding-guidelines/logoMisuse5@2x.png
