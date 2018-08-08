@@ -7,3 +7,6 @@ vw -http://www.vw.com/?ssem=ssem_lid=43700030362150098&gclid=CjwKCAjwqarbBRBtEiw
 https://www.peacevansseattle.com/
 
 http://www.bustopia.com/vw-bus-paint-samples.html
+https://www.nationalgeographic.com/adventure/lists/camping/13-tips-perfect-campervan-camping-trip/
+
+https://classics.autotrader.com/classic-cars-for-sale/volkswagen-vans-for-sale
