@@ -1,27 +1,6 @@
 
-check if this link will work and then show it off to everyone 
-file:///home/emilym/Documents/codetosuccess/Gradpro/Dreamcar.html#
+https://bloximages.newyork1.vip.townnews.com/omaha.com/content/tncms/assets/v3/editorial/9/e7/9e77e45e-ae3a-11e4-8ffb-cf58d5a716fd/54d51f5758901.image.jpg
 
 
 
-
-{
-  "name": "deploy",
-  "version": "0.1.0",
-  "private": true,
-  "engines": {
-    "npm": "5.7.1",
-    "node": "9.5.0"
-  },
-  "dependencies": {
-    "react": "^16.2.0",
-    "react-dom": "^16.2.0",
-    "react-scripts": "1.1.1"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
-  }
-}
+https://www.billboard.com/articles/news/grammys/8096569/grammys-2018-winners-list
